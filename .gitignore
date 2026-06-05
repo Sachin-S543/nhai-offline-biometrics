@@ -1,0 +1,19 @@
+# Python Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDE Configurations
+.vscode/
+.idea/
+
+# Node modules & Mobile Builds
+Mobile_Application/node_modules/
+Mobile_Application/android/.gradle/
+Mobile_Application/android/app/build/
+Mobile_Application/android/build/
+Mobile_Application/ios/build/
+Mobile_Application/ios/Pods/
+
+# Zip packages
+NHAI_Biometrics_Proposal.zip
